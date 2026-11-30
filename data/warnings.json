@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-11-27T18:57:50+00:00",
-  "count": 264,
+  "generated_at": "2026-11-30T22:31:53+00:00",
+  "count": 265,
   "warnings": [
+    {
+      "id": "ea18add340c3",
+      "guid": "doc-6b0d69da4d1aaed430dca034",
+      "title_raw": "ICU Medical Inc Tego",
+      "company": "ICU Medical Inc Tego",
+      "reference_code": "",
+      "apparatus_name": "ICU Medical Inc Tego",
+      "link": "https://www.igj.nl/documenten/fsn-2026/11/30/icu-medical-inc-tego",
+      "description": "ICU Medical heeft batchspecifieke problemen met de siliconen afdichting van de Tego vastgesteld . De waargenomen defecten aan de siliconen afdichting zijn: opbolling van deze siliconen afdichting.",
+      "pub_date": "2026-11-29T23:00:00+00:00"
+    },
     {
       "id": "307548d3c3a4",
       "guid": "doc-6b09b8c92af2f6669c7ae15e",
