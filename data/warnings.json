@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-11-30T22:31:53+00:00",
-  "count": 265,
+  "generated_at": "2026-12-02T10:50:24+00:00",
+  "count": 269,
   "warnings": [
+    {
+      "id": "644d82227162",
+      "guid": "doc-6b0fd425f08a31e761cd58af",
+      "title_raw": "Fehling instruments  coupling rider",
+      "company": "Fehling instruments  coupling rider",
+      "reference_code": "",
+      "apparatus_name": "Fehling instruments  coupling rider",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/02/fehling-instruments-gmbh-coupling-rider",
+      "description": "The EEP-0 coupling rider is part of a retractor system and is used to secure the EEL-4F hook guide to the retractor frame. A customer informed us that the hook guide became jammed in the coupling rider during surgery and could not be released by...",
+      "pub_date": "2026-12-01T23:00:00+00:00"
+    },
+    {
+      "id": "78df72ef1334",
+      "guid": "doc-6b0fcc82f08a31c73bcd5877",
+      "title_raw": "Covidien llc Fred Anti Fog Kit",
+      "company": "Covidien llc Fred Anti Fog Kit",
+      "reference_code": "",
+      "apparatus_name": "Covidien llc Fred Anti Fog Kit",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/02/covidien-llc-fred-anti-fog-kit",
+      "description": "Medtronic heeft ontdekt dat de mogelijkheid bestaat dat de fles in de FRED™ 2-anticondenskit\nvloeistof lekt als gevolg van de variabiliteit in het productieproces.",
+      "pub_date": "2026-12-01T23:00:00+00:00"
+    },
+    {
+      "id": "99d51b992028",
+      "guid": "doc-6b0fcf714d1aaef667dcb412",
+      "title_raw": "KLS Martin SE and Co.KG Recos Radius reconstruction plates",
+      "company": "KLS Martin SE and Co.KG Recos Radius reconstruction plates",
+      "reference_code": "",
+      "apparatus_name": "KLS Martin SE and Co.KG Recos Radius reconstruction plates",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/02/kls-martin-se-and-co.kg-recos-radius-reconstruction-plates",
+      "description": "This Field Safety Corrective Action (FSCA) is being initiated due to an identified issue with the removal of the drill sleeves from Recos Radius Plates. It has been observed that the drill sleeves cannot be removed as intended from all plates,...",
+      "pub_date": "2026-12-01T23:00:00+00:00"
+    },
+    {
+      "id": "b90a37718b15",
+      "guid": "doc-6b0fd0ec4d1aae2d45dcb43a",
+      "title_raw": "Abbott Point of Care i-STAT hs-TnI cartridge",
+      "company": "Abbott Point of Care i",
+      "reference_code": "STAT hs",
+      "apparatus_name": "TnI cartridge",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/02/abbott-point-of-care-i-stat-hs-tni-cartridge",
+      "description": "Abbott has identified that lots beginning with A24, A25, B25, B26, C26, and D26 may have a reduced ability to mitigate certain forms of analytical interference, including macrotroponin and heterophile antibody-related interference, due to...",
+      "pub_date": "2026-12-01T23:00:00+00:00"
+    },
     {
       "id": "ea18add340c3",
       "guid": "doc-6b0d69da4d1aaed430dca034",
