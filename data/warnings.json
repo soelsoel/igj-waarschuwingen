@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-02T10:50:24+00:00",
-  "count": 269,
+  "generated_at": "2026-12-03T13:22:22+00:00",
+  "count": 275,
   "warnings": [
+    {
+      "id": "65032cf3b965",
+      "guid": "doc-6b111e2c4d1aae1c27dcbf13",
+      "title_raw": "GE Healthcare Centricity Universal Viewer Centricity Pacs",
+      "company": "GE Healthcare Centricity Universal Viewer Centricity Pacs",
+      "reference_code": "",
+      "apparatus_name": "GE Healthcare Centricity Universal Viewer Centricity Pacs",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/03/ge-healthcare-centricity-universal-viewer-centricity-pacs-iw",
+      "description": "GE HealthCare heeft kennis genomen van een kwetsbaarheid op het gebied van cyberbeveiliging die van invloed is op Centricity Universal Viewer (UV) en Centricity PACS-IW (PACS-IW) (zie Getroffen producten hieronder) wanneer deze via een...",
+      "pub_date": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "id": "d979f8d39e76",
+      "guid": "doc-6b111bfaf08a31470ccd6175",
+      "title_raw": "Baxter Healthcare sa prismax V3 prismax V2",
+      "company": "Baxter Healthcare sa prismax V3 prismax V2",
+      "reference_code": "",
+      "apparatus_name": "Baxter Healthcare sa prismax V3 prismax V2",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/03/baxter-healthcare-sa-prismax-v3-prismax-v2",
+      "description": "Vantive is issuing this Correction tor PrisMax Systems because two device conditions may occur during operation and may interrupt therapy: touchscreen unresponsiveness and scale-related Call Service alarms. Affected devices will be corrected...",
+      "pub_date": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "id": "3ec8337eb08c",
+      "guid": "doc-6b111c384d1aaebb31dcbeeb",
+      "title_raw": "Fritz Stephan gmbh sophie",
+      "company": "Fritz Stephan gmbh sophie",
+      "reference_code": "",
+      "apparatus_name": "Fritz Stephan gmbh sophie",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/03/fritz-stephan-gmbh-sophie",
+      "description": "Gebruikers meldden dat de ademgasbevochtiger onvoldoende bevochtigingsprestaties leverde, wat mogelijk een nadelig effect op de therapie kan hebben.",
+      "pub_date": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "id": "800783eb9f12",
+      "guid": "doc-6b111b7a4d1aaed527dcbee4",
+      "title_raw": "Shenzhen Mindray Bio-Medical Electronics BeneVision WorkStation",
+      "company": "Shenzhen Mindray Bio",
+      "reference_code": "",
+      "apparatus_name": "Medical Electronics BeneVision WorkStation",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/03/shenzhen-mindray-bio-medical-electronics-benevision-workstation-viewstatio",
+      "description": "Mindray heeft vastgesteld dat, wanneer er netwerkjitter optreedt tussen het CentralStation en de masterserver, er een kleine kans bestaat dat het Workstation of ViewStation waarop bepaalde getroffen softwareversies draaien, af en toe de verbinding...",
+      "pub_date": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "id": "266717100107",
+      "guid": "doc-6b111a9c4d1aaed527dcbedd",
+      "title_raw": "Hamilton Medical Ag Hamilton C6",
+      "company": "Hamilton Medical Ag Hamilton C6",
+      "reference_code": "",
+      "apparatus_name": "Hamilton Medical Ag Hamilton C6",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/03/hamilton-medical-ag-hamilton-c6",
+      "description": "Certain ventilators with serial numbers as indicated in the table at the beginning of this FSN are equipped with a blower module that is prone to reach the end of iits service life earlier than expected. In some cases, the ventilator was...",
+      "pub_date": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "id": "aaeb2db4755f",
+      "guid": "doc-6b111857f08a315ba1cd6150",
+      "title_raw": "Arrow International LLC Aortic Balloon Pump",
+      "company": "Arrow International LLC Aortic Balloon Pump",
+      "reference_code": "",
+      "apparatus_name": "Arrow International LLC Aortic Balloon Pump",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/03/arrow-international-llc-aortic-balloon-pump",
+      "description": "Arrow International LLC, a subsidiary of Teleflex Incorporated (collectively “Teleflex”), has initiated a voluntary Field Safety Corrective Action ”FSCA” for the above listed product codes and serial numbers of specific models of the Arrow® AC3...",
+      "pub_date": "2026-12-02T23:00:00+00:00"
+    },
     {
       "id": "644d82227162",
       "guid": "doc-6b0fd425f08a31e761cd58af",
