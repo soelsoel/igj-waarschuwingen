@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-03T13:22:22+00:00",
-  "count": 275,
+  "generated_at": "2026-12-04T17:56:32+00:00",
+  "count": 277,
   "warnings": [
+    {
+      "id": "1a8afb67e08f",
+      "guid": "doc-6b1298504d1aae0c4bdccbbb",
+      "title_raw": "EPflex Feinwerktechnik GmbH The products are quidewires for peripheral applications",
+      "company": "EPflex Feinwerktechnik GmbH The products are quidewires for peripheral applications",
+      "reference_code": "",
+      "apparatus_name": "EPflex Feinwerktechnik GmbH The products are quidewires for peripheral applications",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/04/epflex-feinwerktechnik-gmbh-the-products-are-quidewires-for-peripheral-applications",
+      "description": "The sterile packaging of the products failed the microbial barrier test after five years of real-time aging. Therefore, there is no evidence that the sterile packaging can maintain product sterility over a shelf life of five vears.",
+      "pub_date": "2026-12-03T23:00:00+00:00"
+    },
+    {
+      "id": "207a24681859",
+      "guid": "doc-6b129744f08a3151cbcd6d0e",
+      "title_raw": "Philips Medical Systems Nederland BV Philips Azurion Systems",
+      "company": "Philips Medical Systems Nederland BV Philips Azurion Systems",
+      "reference_code": "",
+      "apparatus_name": "Philips Medical Systems Nederland BV Philips Azurion Systems",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/04/philips-medical-systems-nederland-bv-philips-azurion-systems",
+      "description": "De voedingverdelingseenheid is een intern onderdeel van het Philips Azurion-systeem dat meerdere voedingen bevat. Philips heeft vastgesteld dat in bepaalde Azurion-systemen een of meer van deze voedingen kunnen uitvallen door energiepieken...",
+      "pub_date": "2026-12-03T23:00:00+00:00"
+    },
     {
       "id": "65032cf3b965",
       "guid": "doc-6b111e2c4d1aae1c27dcbf13",
