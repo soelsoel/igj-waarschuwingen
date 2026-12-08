@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-04T17:56:32+00:00",
-  "count": 277,
+  "generated_at": "2026-12-08T20:24:36+00:00",
+  "count": 278,
   "warnings": [
+    {
+      "id": "c93bb9ca43c2",
+      "guid": "doc-6b183082e402bf5566e6905a",
+      "title_raw": "BioFire Diagnostics, LLC, FA-TWD-000081, BIOFIRE FILMARRAY TORCH Base",
+      "company": "BioFire Diagnostics, LLC",
+      "reference_code": "FA-TWD",
+      "apparatus_name": "000081, BIOFIRE FILMARRAY TORCH Base",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/08/biofire-diagnostics-llc-fa-twd-000081-biofire-filmarray-torch-base",
+      "description": "Our CAPA investigation determined this increased risk may be seen on BIOFIRE FILMARRAY TORCH systems that are power cycled frequently. Power cyclingcan lead to arcing inside of the power switch and may result in carbon build-up and/or deformation...",
+      "pub_date": "2026-12-07T23:00:00+00:00"
+    },
     {
       "id": "1a8afb67e08f",
       "guid": "doc-6b1298504d1aae0c4bdccbbb",
