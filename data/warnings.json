@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-08T20:24:36+00:00",
-  "count": 278,
+  "generated_at": "2026-12-10T09:34:35+00:00",
+  "count": 281,
   "warnings": [
+    {
+      "id": "db476872c61d",
+      "guid": "doc-6b1a63e0e557899bb15f73be",
+      "title_raw": "Siemens Healthcare Diagnostics Inc, ACHC 26-07, Atellica CH Urine Albumin .UAlb.",
+      "company": "Siemens Healthcare Diagnostics Inc",
+      "reference_code": "ACHC 26-07",
+      "apparatus_name": "Atellica CH Urine Albumin .UAlb.",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/siemens-healthcare-diagnostics-inc-achc-26-07-atellica-ch-urine-albumin-ualb",
+      "description": "Siemens Healthineers has confirmed, through the investigation of customer complaints, the potential for the following issues associated with processing Atellica CH Urine Albumin (UAlb) tests on Atellica CH and Atellica CI analyzers.\n•  Falsely...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "996eb63a8cc7",
+      "guid": "doc-6b1a6f16e402bf8442e6c447",
+      "title_raw": "GS Elektromedizinische Geräte G. Stemple GmbH, FSN-036, Corpuls3",
+      "company": "GS Elektromedizinische Geräte G. Stemple GmbH",
+      "reference_code": "FSN-036",
+      "apparatus_name": "Corpuls3",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/gs-elektromedizinische-gerate-g.-stemple-gmbh-fsn-036-corpuls3",
+      "description": "We have received reports that, in certain circumstances, the monitoring unit may restart. This behaviour has been observed with increasing frequency in connection with daily testing, when the test shock is delivered before the monitoring unit has...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "7a8b87aa8ffd",
+      "guid": "doc-6b1a6b10e402bf6f60e6c406",
+      "title_raw": "CODAN pvb Critical Care GmbH, 26-09-098, Monitoring set, single, Xtrans®, 3ml/h, ABSS",
+      "company": "CODAN pvb Critical Care GmbH",
+      "reference_code": "26-09-098",
+      "apparatus_name": "Monitoring set, single, Xtrans®, 3ml/h, ABSS",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/codan-pvb-critical-care-gmbh-26-09-098-monitoring-set-single-xtrans-3ml-h-abss",
+      "description": "Een productiefout bij de montage van het spoelsysteem kan leiden tot een verhoogde spoelsnelheid.",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
     {
       "id": "c93bb9ca43c2",
       "guid": "doc-6b183082e402bf5566e6905a",
