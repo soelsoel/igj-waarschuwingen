@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T09:34:35+00:00",
-  "count": 281,
+  "generated_at": "2026-12-11T03:25:19+00:00",
+  "count": 292,
   "warnings": [
     {
       "id": "db476872c61d",
@@ -36,6 +36,105 @@
       "pub_date": "2026-12-09T23:00:00+00:00"
     },
     {
+      "id": "4f6f4a74a4e6",
+      "guid": "doc-6b1ab13ce557896a895f8a69",
+      "title_raw": "TORNIER SAS Blueprint R Software",
+      "company": "TORNIER SAS Blueprint R Software",
+      "reference_code": "",
+      "apparatus_name": "TORNIER SAS Blueprint R Software",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/tornier-sas-blueprint-r-software",
+      "description": "In Blueprint Software Version 4.2.2, a software bug allows users to select Pyrocarbon Humeral Heads for Tornier HRS (Humeral Reconstruction System) with Tornier  Flex  compatibility  when  selecting a  Hemiarthroplasty  procedure. Pyrocarbon heads...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "06acb4691ecf",
+      "guid": "doc-6b1aafb8e402bf2b9fe6d276",
+      "title_raw": "Medline International France SAS Steriele chirurgische jassen en afdeklakens",
+      "company": "Medline International France SAS Steriele chirurgische jassen en afdeklakens",
+      "reference_code": "",
+      "apparatus_name": "Medline International France SAS Steriele chirurgische jassen en afdeklakens",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/medline-international-france-sas-fsn-26-10-steriele-chirurgische-jassen-en-afdeklakens",
+      "description": "Medline heeft vernomen dat bepaalde producten die onder FSN 26/01 vallen, onbedoeld zijn gedistribueerd.",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "d970e38f1594",
+      "guid": "doc-6b1aa57de402bfcc21e6d0d3",
+      "title_raw": "Shockwave Medical Inc Shockwave Reducer",
+      "company": "Shockwave Medical Inc Shockwave Reducer",
+      "reference_code": "",
+      "apparatus_name": "Shockwave Medical Inc Shockwave Reducer",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/shockwave-medical-inc-fsca-2026-000065-shockwave-reducer",
+      "description": "Het doel van deze brief is u te informeren dat Shockwave Medical, Inc. (een bedrijf van Johnson & Johnson) vrijwillig een corrigerende actie in verband met de veiligheid in het veld uitvoert voor geselecteerde partijen van Shockwave Reducer...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "8d3610cfe437",
+      "guid": "doc-6b1a8737e402bf3e30e6ccb3",
+      "title_raw": "Philips Image Guided Therapy Corporation, Colorado, C&R 2026-IGT-IGTD-004, IntraSight Plus",
+      "company": "Philips Image Guided Therapy Corporation",
+      "reference_code": "Colorado",
+      "apparatus_name": "C&R 2026-IGT-IGTD-004, IntraSight Plus",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/philips-image-guided-therapy-corporation-colorado-cr-2026-igt-igtd-004-intrasight-plus",
+      "description": "During IVUS co-registration, the physician pulls the catheter back continuously while live fluoroscopy and IVUS images are recorded. The IntraSight Plus IFU states that the catheter may be pulled back at a speed of up to 5 mm/s. Pulling the...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "c9639073bd09",
+      "guid": "doc-6b1a9b69e55789ffeb5f8368",
+      "title_raw": "Cook Endoscopy Wilson-Cook Medical Inc 2026FA0006 Instinct Plus Endoscopic Clipping Device",
+      "company": "Cook Endoscopy Wilson",
+      "reference_code": "",
+      "apparatus_name": "Cook Medical Inc 2026FA0006 Instinct Plus Endoscopic Clipping Device",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/cook-endoscopy-wilson-cook-medical-inc-2026fa0006-instinct-plus-endoscopic-clipping-device",
+      "description": "Cook Medical has received complaints that the clip did not release from the delivery catheter when the handle was actuated for deployment according to the Instructions for Use, and the clip remained attached to the catheter. Investigation...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "d6305139f4db",
+      "guid": "doc-6b1acaa0e402bf739be7033e",
+      "title_raw": "HeartWare Inc HeartWareTM Battery Charger AC Adapter",
+      "company": "HeartWare Inc HeartWareTM Battery Charger AC Adapter",
+      "reference_code": "",
+      "apparatus_name": "HeartWare Inc HeartWareTM Battery Charger AC Adapter",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/heartware-inc.-heartwaretm-battery-charger-ac-adapter",
+      "description": "Dit is een vervolg op de mededeling van Medtronic aan klanten in januari 2020 getiteld \"Belangrijke veiligheidskennisgeving\" betreffende de mogelijkheid voor een gebruiker van een HVAD-systeem om per ongeluk de AC-adapter van de batterijlader in...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "9490843f87e9",
+      "guid": "doc-6b1aab6fe55789dadf5f89b7",
+      "title_raw": "PharmaPartners BV FSCA 26-28-P Pharmacom",
+      "company": "PharmaPartners BV FSCA 26",
+      "reference_code": "28",
+      "apparatus_name": "P Pharmacom",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/pharmapartners-bv-fsca-26-28-p-pharmacom",
+      "description": "U ontvangt deze 'Field Safety Notice' (FSN) naar aanleiding van een probleem dat wij hebben geconstateerd met het overzicht controle aanschrijfbufferwijzigingen in Pharmacom waardoor mogelijk niet alle wijzigingen werden getoond.",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "6090010a839a",
+      "guid": "doc-6b1aa73ae402bf2c96e6d10f",
+      "title_raw": "OSYPKA GmbH MAGiC Magnetic Interventional Ablation Catheter",
+      "company": "OSYPKA GmbH MAGiC Magnetic Interventional Ablation Catheter",
+      "reference_code": "",
+      "apparatus_name": "OSYPKA GmbH MAGiC Magnetic Interventional Ablation Catheter",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/osypka-gmbh-magic-magnetic-interventional-ablation-catheter",
+      "description": "During the evaluation of complaints and market surveillance data, it was found that, whilst advancing and positioning the catheter, the tip of the catheter may form a half-loop (or overlapping loop) with one of its proximal (rear) magnets, thereby...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "id": "5110d0c7a97f",
+      "guid": "doc-6b1a8c72e402bfb693e6cdbd",
+      "title_raw": "Aesculap AG FSCA 306 reusable gynecological curettes",
+      "company": "Aesculap AG FSCA 306 reusable gynecological curettes",
+      "reference_code": "",
+      "apparatus_name": "Aesculap AG FSCA 306 reusable gynecological curettes",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/10/aesculap-ag-fsca-306-reusable-gynecological-curettes",
+      "description": "Aesculap AG heeft vastgesteld dat de momenteel goedgekeurde gebruiksaanwijzingen {lnstructions for Use, IFU) (zie hoofdstuk 2.7) voor herbruikbare gynaecologische curettes die bedoeld zijn voor intra-uterien gebruik, het erkende...",
+      "pub_date": "2026-12-09T23:00:00+00:00"
+    },
+    {
       "id": "c93bb9ca43c2",
       "guid": "doc-6b183082e402bf5566e6905a",
       "title_raw": "BioFire Diagnostics, LLC, FA-TWD-000081, BIOFIRE FILMARRAY TORCH Base",
@@ -66,6 +165,17 @@
       "apparatus_name": "Philips Medical Systems Nederland BV Philips Azurion Systems",
       "link": "https://www.igj.nl/documenten/fsn-2026/12/04/philips-medical-systems-nederland-bv-philips-azurion-systems",
       "description": "De voedingverdelingseenheid is een intern onderdeel van het Philips Azurion-systeem dat meerdere voedingen bevat. Philips heeft vastgesteld dat in bepaalde Azurion-systemen een of meer van deze voedingen kunnen uitvallen door energiepieken...",
+      "pub_date": "2026-12-03T23:00:00+00:00"
+    },
+    {
+      "id": "9ab431e3517b",
+      "guid": "doc-6b1a811ae402bf0f6fe6c973",
+      "title_raw": "EPflex Feinwerktechnik GmbH The products are quidewires for peripheral applications",
+      "company": "EPflex Feinwerktechnik GmbH The products are quidewires for peripheral applications",
+      "reference_code": "",
+      "apparatus_name": "EPflex Feinwerktechnik GmbH The products are quidewires for peripheral applications",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/04/epflex-feinwerktechnik-gmbh-the-products-are-quidewires-for-peripheral-applications",
+      "description": "The sterile packaging of the products failed the microbial barrier test after five years of real-time aging. Therefore, there is no evidence that the sterile packaging can maintain product sterility over a shelf life of five vears.",
       "pub_date": "2026-12-03T23:00:00+00:00"
     },
     {
@@ -126,6 +236,17 @@
     {
       "id": "aaeb2db4755f",
       "guid": "doc-6b111857f08a315ba1cd6150",
+      "title_raw": "Arrow International LLC Aortic Balloon Pump",
+      "company": "Arrow International LLC Aortic Balloon Pump",
+      "reference_code": "",
+      "apparatus_name": "Arrow International LLC Aortic Balloon Pump",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/03/arrow-international-llc-aortic-balloon-pump",
+      "description": "Arrow International LLC, a subsidiary of Teleflex Incorporated (collectively “Teleflex”), has initiated a voluntary Field Safety Corrective Action ”FSCA” for the above listed product codes and serial numbers of specific models of the Arrow® AC3...",
+      "pub_date": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "id": "91b486073dc1",
+      "guid": "doc-6b1aa9efe402bf245fe6d18b",
       "title_raw": "Arrow International LLC Aortic Balloon Pump",
       "company": "Arrow International LLC Aortic Balloon Pump",
       "reference_code": "",
