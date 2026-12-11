@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-11T03:25:19+00:00",
-  "count": 292,
+  "generated_at": "2026-12-11T20:50:37+00:00",
+  "count": 295,
   "warnings": [
+    {
+      "id": "436e9a2d67c9",
+      "guid": "doc-6b1bb91de55789863e5fa26c",
+      "title_raw": "Barco NV Barco",
+      "company": "Barco NV Barco",
+      "reference_code": "",
+      "apparatus_name": "Barco NV Barco",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/11/barco-nv-barco",
+      "description": "Barco heeft meldingen ontvangen dat het beschermglas aan de voorkant van het scherm gedeeltelijk losgekomen is van de rand, zoals te zien is op de onderstaande afbeelding.",
+      "pub_date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "49dd7815053b",
+      "guid": "doc-6b1bb40de55789f5285fa208",
+      "title_raw": "ZARYS International sp z o o ENDOTRACHEAL TUBE CUFFED ID",
+      "company": "ZARYS International sp z o o ENDOTRACHEAL TUBE CUFFED ID",
+      "reference_code": "",
+      "apparatus_name": "ZARYS International sp z o o ENDOTRACHEAL TUBE CUFFED ID",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/11/zarys-international-sp-z-o-o-endotracheal-tube-cuffed-id",
+      "description": "Wij informeren u dat er een defect is vastgesteld bij endotracheale tubes met cuff (REF: RIM-75). Het defect bestaat uit de aanwezigheid van een fragment materiaal (braam in de vorm van een uitsteeksel) in het gebied van de laslijn aan het distale...",
+      "pub_date": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "id": "f32c55ad2c96",
+      "guid": "doc-6b1bb7a2e402bf5669e706bd",
+      "title_raw": "Boston Scientific Corporation FARAWAVE Pulsed Field Ablation Catheter",
+      "company": "Boston Scientific Corporation FARAWAVE Pulsed Field Ablation Catheter",
+      "reference_code": "",
+      "apparatus_name": "Boston Scientific Corporation FARAWAVE Pulsed Field Ablation Catheter",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/11/boston-scientific-corporation-farawave-pulsed-field-ablation-catheter",
+      "description": "Boston Scientific heeft een verpakkingsfout ontdekt die kan leiden tot gaten, sneden of scheuren in de steriele verpakking, waardoor de steriele barrière en het vermogen om de steriliteit van het product tot het moment van gebruik te behouden,...",
+      "pub_date": "2026-12-10T23:00:00+00:00"
+    },
     {
       "id": "db476872c61d",
       "guid": "doc-6b1a63e0e557899bb15f73be",
