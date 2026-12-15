@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-11T20:50:37+00:00",
-  "count": 295,
+  "generated_at": "2026-12-15T05:04:18+00:00",
+  "count": 298,
   "warnings": [
+    {
+      "id": "155236b43f17",
+      "guid": "doc-6b1fe6a2e402bf3ee7e7472f",
+      "title_raw": "S.B.M. S.A.S. FIXIT",
+      "company": "S.B.M. S.A.S. FIXIT",
+      "reference_code": "",
+      "apparatus_name": "S.B.M. S.A.S. FIXIT",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/14/s.b.m.-s.a.s.-fixit",
+      "description": "We have identified a potential risk associated with certain lots of medical devices used for rotator cuff repair.\nA suspected presence of sharp edges has been identified on the screwdriver onto which the implant is pre-mounted.",
+      "pub_date": "2026-12-13T23:00:00+00:00"
+    },
+    {
+      "id": "a65952fa94be",
+      "guid": "doc-6b1fef47e557890e64601adc",
+      "title_raw": "Richter Rubber Technology Sdn. Bhd.  Adloran Releaf ea",
+      "company": "Richter Rubber Technology Sdn. Bhd.  Adloran Releaf ea",
+      "reference_code": "",
+      "apparatus_name": "Richter Rubber Technology Sdn. Bhd.  Adloran Releaf ea",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/14/richter-rubber-technology-sdn.-bhd-adloran-releaf-ea",
+      "description": "Het Franse ministeriële besluit van 22 oktober 2026, gepubliceerd op 30 oktober 2026, schort het in de handel brengen en de invoer op van bepaalde ultradunne condooms die door RRT zijn vervaardigd volgens de vroegere handmatige methode voor het...",
+      "pub_date": "2026-12-13T23:00:00+00:00"
+    },
+    {
+      "id": "c69a0f4fce20",
+      "guid": "doc-6b1fedcee402bf3ee7e75d26",
+      "title_raw": "OTN Innovations B.V. OTNI offsetplate 10mm and OTNI offsetplate 20mm",
+      "company": "OTN Innovations B.V. OTNI offsetplate 10mm and OTNI offsetplate 20mm",
+      "reference_code": "",
+      "apparatus_name": "OTN Innovations B.V. OTNI offsetplate 10mm and OTNI offsetplate 20mm",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/14/otn-innovations-b.v.-otni-offsetplate",
+      "description": "Our investigations have identified a specific prosthetic alignment configuration that may lead to\npremature material fatigue, potentially resulting in a loss of prosthetic function.",
+      "pub_date": "2026-12-13T23:00:00+00:00"
+    },
     {
       "id": "436e9a2d67c9",
       "guid": "doc-6b1bb91de55789863e5fa26c",
