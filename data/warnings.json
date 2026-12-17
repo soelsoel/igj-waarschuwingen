@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-15T05:04:18+00:00",
-  "count": 298,
+  "generated_at": "2026-12-17T21:11:52+00:00",
+  "count": 303,
   "warnings": [
+    {
+      "id": "cc600e994504",
+      "guid": "doc-6b243e27e55789b2d661f14a",
+      "title_raw": "Roche Diagnostics GmbH cobas c 303 analytical unit",
+      "company": "Roche Diagnostics GmbH cobas c 303 analytical unit",
+      "reference_code": "",
+      "apparatus_name": "Roche Diagnostics GmbH cobas c 303 analytical unit",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/17/roche-diagnostics-gmbh-cobas-c-303-analytical-unit",
+      "description": "We have received complaints where vacuum tubing of the cell rinse unit of the cobas® c 303 analytical unit prematurely deteriorated. Investigations confirmed the issue. In the event of small pinholes or cracks, no clear impact on analytical...",
+      "pub_date": "2026-12-16T23:00:00+00:00"
+    },
+    {
+      "id": "db1a6f3794f3",
+      "guid": "doc-6b243497e557898a8961f12a",
+      "title_raw": "ICU Medical Inc Portex Endotracheal Tubes",
+      "company": "ICU Medical Inc Portex Endotracheal Tubes",
+      "reference_code": "",
+      "apparatus_name": "ICU Medical Inc Portex Endotracheal Tubes",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/17/icu-medical-inc-portex-endotracheal-tubes",
+      "description": "ICU Medical heeft een batchspecifiek productieprobleem vastgesteld dat bepaalde Portex ™-endotracheale tubes treft. Deze tubes zijn vervaardigd met een hars waarvan het percentage weekmaker varieert, wat mogelijk kan leiden tot een zachter...",
+      "pub_date": "2026-12-16T23:00:00+00:00"
+    },
+    {
+      "id": "8ec9f118a2a4",
+      "guid": "doc-6b243dabe557890bb661f146",
+      "title_raw": "Philips Image Guided Therapy Corporation Bridge Plus Occlusion Balloon",
+      "company": "Philips Image Guided Therapy Corporation Bridge Plus Occlusion Balloon",
+      "reference_code": "",
+      "apparatus_name": "Philips Image Guided Therapy Corporation Bridge Plus Occlusion Balloon",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/17/philips-image-guided-therapy-corporation-bridge-plus-occlusion-balloon",
+      "description": "Philips is aware of a potential safety issue impacting Bridge Plus Occlusion Balloon, where there may be an occluded guidewire lumen, foreign material within the guidewire lumen, and inability to inflate the balloon.",
+      "pub_date": "2026-12-16T23:00:00+00:00"
+    },
+    {
+      "id": "3fdbf05c04d2",
+      "guid": "doc-6b2438f0e557890f2861f131",
+      "title_raw": "Boston Scientific Corporation WATCHMAN FLX Closure Device with Delivery System",
+      "company": "Boston Scientific Corporation WATCHMAN FLX Closure Device with Delivery System",
+      "reference_code": "",
+      "apparatus_name": "Boston Scientific Corporation WATCHMAN FLX Closure Device with Delivery System",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/17/boston-scientific-corporation-watchman-flx-closure-device-with-delivery-system",
+      "description": "Tijdens een routinematige productie-inspectie ontdekte Boston Scientific de afwijking, die ertoe kan leiden dat kleine, waarschijnlijk onzichtbare stukjes materiaal zich tijdens gebruik ophopen op of losraken van de binnenbekleding van de WATCHMAN...",
+      "pub_date": "2026-12-16T23:00:00+00:00"
+    },
+    {
+      "id": "9ffcffc3f23a",
+      "guid": "doc-6b24365de402bfb29fe93dfc",
+      "title_raw": "Rocket Medical Plc Rocket 20Fg Seldinger Chest Catheter",
+      "company": "Rocket Medical Plc Rocket 20Fg Seldinger Chest Catheter",
+      "reference_code": "",
+      "apparatus_name": "Rocket Medical Plc Rocket 20Fg Seldinger Chest Catheter",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/17/rocket-medical-plc-rocket-20fg-seldinger-chest-catheter",
+      "description": "Rocket Medical have received reports of instances where the Seldinger double-ended connector indicated in Figure 1 supplied within the affected kits does not fit securely into the drainage tubing.\nThe Seldinger double-ended connector is intended...",
+      "pub_date": "2026-12-16T23:00:00+00:00"
+    },
     {
       "id": "155236b43f17",
       "guid": "doc-6b1fe6a2e402bf3ee7e7472f",
