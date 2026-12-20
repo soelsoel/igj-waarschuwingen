@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-17T21:11:52+00:00",
-  "count": 303,
+  "generated_at": "2026-12-20T18:21:11+00:00",
+  "count": 307,
   "warnings": [
+    {
+      "id": "a0792655224b",
+      "guid": "doc-6b2808b2e402bf9b42e9f392",
+      "title_raw": "Abbott Molecular alinity m system and alinity m system",
+      "company": "Abbott Molecular alinity m system and alinity m system",
+      "reference_code": "",
+      "apparatus_name": "Abbott Molecular alinity m system and alinity m system",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/20/abbott-molecular-alinity-m-system-and-alinity-m-system",
+      "description": "Abbott has determined that the Viton peristaltic pump tubing installed on your lmpacted Alinity m System(s} may experience premature degradation and failure, resulting in loss of intended waste­fluid transfer functionality and liquid overflow...",
+      "pub_date": "2026-12-19T23:00:00+00:00"
+    },
+    {
+      "id": "ed49e9efda4f",
+      "guid": "doc-6b28072be557898fcc62bc7f",
+      "title_raw": "Stryker instruments elite modified straight attachment",
+      "company": "Stryker instruments elite modified straight attachment",
+      "reference_code": "",
+      "apparatus_name": "Stryker instruments elite modified straight attachment",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/20/stryker-instruments-elite-7cm-modified-straight-attachment",
+      "description": "There is potential for the bearing shield inside the bearing assembly to disengage due to a misalignment error. A disengaged shield can reduce the space needed for the snap-clip to seat properly, increasing the likelihood of the clip loosening or...",
+      "pub_date": "2026-12-19T23:00:00+00:00"
+    },
+    {
+      "id": "db5563057a29",
+      "guid": "doc-6b28103de402bf9b42e9f396",
+      "title_raw": "Hamilton Medical AG hamilton-C6",
+      "company": "Hamilton Medical AG hamilton",
+      "reference_code": "",
+      "apparatus_name": "C6",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/20/hamilton-medical-ag-hamilton-c6",
+      "description": "Tijdens activiteiten in het kader van Post Market Surveillance heeft Hamilton Medical AG bij \nHAMILTON-C6-beademingstoestellen met softwareversies 2.0.0 en 2.0.1 softwaregedrag vastgesteld dat verband houdt met alarmen/softwareafwijkingen die...",
+      "pub_date": "2026-12-19T23:00:00+00:00"
+    },
+    {
+      "id": "be4a6a81c0c6",
+      "guid": "doc-6b280dd7e55789f71b62bc91",
+      "title_raw": "Medkonsult medical technology s.r.o. uromic symphony",
+      "company": "Medkonsult medical technology s.r.o. uromic symphony",
+      "reference_code": "",
+      "apparatus_name": "Medkonsult medical technology s.r.o. uromic symphony",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/20/medkonsult-medical-technology-s.r.o.-uromic-symphony",
+      "description": "De fabrikant heeft een fout vastgesteld in de aansluiting van de luidspreker van de monitor van het urodynamische systeem UROMIC Symphony. De luidsprekerkabel heeft een monostekker en is aangesloten op de stereo-uitgang van de versterker. De...",
+      "pub_date": "2026-12-19T23:00:00+00:00"
+    },
     {
       "id": "cc600e994504",
       "guid": "doc-6b243e27e55789b2d661f14a",
