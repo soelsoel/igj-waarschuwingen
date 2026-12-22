@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-20T18:21:11+00:00",
-  "count": 307,
+  "generated_at": "2026-12-22T08:52:07+00:00",
+  "count": 308,
   "warnings": [
+    {
+      "id": "6415ec810287",
+      "guid": "doc-6b2a3561e402bf4175ea9336",
+      "title_raw": "Medical Components Inc Pro PICCCT",
+      "company": "Medical Components Inc Pro PICCCT",
+      "reference_code": "",
+      "apparatus_name": "Medical Components Inc Pro PICCCT",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/22/medical-components-inc-pro-piccct",
+      "description": "Medcomp became aware of a condition in which the hydrophilic coating on the guidewire may swell inconsistently when hydrated with saline, resulting in clumping.",
+      "pub_date": "2026-12-21T23:00:00+00:00"
+    },
     {
       "id": "a0792655224b",
       "guid": "doc-6b2808b2e402bf9b42e9f392",
