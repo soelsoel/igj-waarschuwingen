@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T08:52:07+00:00",
-  "count": 308,
+  "generated_at": "2026-12-22T16:44:31+00:00",
+  "count": 309,
   "warnings": [
     {
       "id": "6415ec810287",
@@ -11,6 +11,17 @@
       "apparatus_name": "Medical Components Inc Pro PICCCT",
       "link": "https://www.igj.nl/documenten/fsn-2026/12/22/medical-components-inc-pro-piccct",
       "description": "Medcomp became aware of a condition in which the hydrophilic coating on the guidewire may swell inconsistently when hydrated with saline, resulting in clumping.",
+      "pub_date": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "id": "78c0f0665612",
+      "guid": "doc-6b2a71b93a81612ca25f6b49",
+      "title_raw": "Heraeus Medical GmbH 201351941 PALAMIX uno",
+      "company": "Heraeus Medical GmbH 201351941 PALAMIX uno",
+      "reference_code": "",
+      "apparatus_name": "Heraeus Medical GmbH 201351941 PALAMIX uno",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/22/heraeus-medical-gmbh-201351941-palamix-uno",
+      "description": "Tijdens tests is mogelijke contaminatie van partij 223485F van ons PALAMIX® uno-systeem vastgesteld; deze partij is daarom niet vrijgegeven door de afdeling Kwaliteitscontrole. De producten werden niettemin gesteriliseerd met de bedoeling ze als...",
       "pub_date": "2026-12-21T23:00:00+00:00"
     },
     {
