@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-22T16:44:31+00:00",
-  "count": 309,
+  "generated_at": "2026-12-24T10:19:44+00:00",
+  "count": 314,
   "warnings": [
+    {
+      "id": "3fe29496ccb3",
+      "guid": "doc-6b2ce128e402bfb283eb6577",
+      "title_raw": "GE Healthcare centricity universal viewer centricity pacs",
+      "company": "GE Healthcare centricity universal viewer centricity pacs",
+      "reference_code": "",
+      "apparatus_name": "GE Healthcare centricity universal viewer centricity pacs",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/24/ge-healthcare-centricity-universal-viewer-centricity-pacs-iw",
+      "description": "Het doel van deze brief is om u te informeren over een wijziging in de Details betrokken producten. Met name wordt hiermee verduidelijkt dat alle softwareversies van Centricity Universal Viewer 7.0, inclusief UV7.0 SP2.0.2, worden getroffen door...",
+      "pub_date": "2026-12-23T23:00:00+00:00"
+    },
+    {
+      "id": "70c6a05774aa",
+      "guid": "doc-6b2cd591e402bf9d62eb6523",
+      "title_raw": "Getinge Disinfection AB Getinge Aquadis 56",
+      "company": "Getinge Disinfection AB Getinge Aquadis 56",
+      "reference_code": "",
+      "apparatus_name": "Getinge Disinfection AB Getinge Aquadis 56",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/24/getinge-disinfection-ab-getinge-aquadis-56",
+      "description": "It has been identified that the capacitor housing in the Aquadis 56 was not connected to protective ground as part\nof the product design.\nIn the reported incident, liquid leakage reached the drain pump motor capacitor, resulting in an electrical...",
+      "pub_date": "2026-12-23T23:00:00+00:00"
+    },
+    {
+      "id": "ce777e2c46e7",
+      "guid": "doc-6b2ccfbee402bf80faeb4e63",
+      "title_raw": "DIXI Medical Microdeep depth electrode",
+      "company": "DIXI Medical Microdeep depth electrode",
+      "reference_code": "",
+      "apparatus_name": "DIXI Medical Microdeep depth electrode",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/24/dixi-medical-microdeep-depth-electrode",
+      "description": "We found that there may be a risk of loss of electrical contact affecting contacts 14, 15,16,17, and 18 on the 18-contact electrodes, and contacts 13,14, and 15 on the 15-contact electrodes (located at the end of the connector, as shown in the...",
+      "pub_date": "2026-12-23T23:00:00+00:00"
+    },
+    {
+      "id": "aa27b4221dd6",
+      "guid": "doc-6b2cda523a816121c9604991",
+      "title_raw": "Heraeus Medical GmbH PALACOS R G pro PALACOS MV G pro COPAL G C pro",
+      "company": "Heraeus Medical GmbH PALACOS R G pro PALACOS MV G pro COPAL G C pro",
+      "reference_code": "",
+      "apparatus_name": "Heraeus Medical GmbH PALACOS R G pro PALACOS MV G pro COPAL G C pro",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/24/heraeus-medical-gmbh-palacos-r-g-pro-palacos-mv-g-pro-copal-g-c-pro",
+      "description": "Een eerdere correctieve veiligheidsmaatregel in het veld (FSCA), die in augustus 2026 werd ingevoerd, hield een aanpassing in van de gebruiksaanwijzing (IFU) en bevatte het advies aan gebruikers om geschikte oogbescherming te dragen. Uit nader...",
+      "pub_date": "2026-12-23T23:00:00+00:00"
+    },
     {
       "id": "6415ec810287",
       "guid": "doc-6b2a3561e402bf4175ea9336",
@@ -22,6 +66,17 @@
       "apparatus_name": "Heraeus Medical GmbH 201351941 PALAMIX uno",
       "link": "https://www.igj.nl/documenten/fsn-2026/12/22/heraeus-medical-gmbh-201351941-palamix-uno",
       "description": "Tijdens tests is mogelijke contaminatie van partij 223485F van ons PALAMIX® uno-systeem vastgesteld; deze partij is daarom niet vrijgegeven door de afdeling Kwaliteitscontrole. De producten werden niettemin gesteriliseerd met de bedoeling ze als...",
+      "pub_date": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "id": "6ede0fbd8daf",
+      "guid": "doc-6b2cdc7b3a816146fc6049ba",
+      "title_raw": "Medical Components Inc Pro PICCCT",
+      "company": "Medical Components Inc Pro PICCCT",
+      "reference_code": "",
+      "apparatus_name": "Medical Components Inc Pro PICCCT",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/22/medical-components-inc-pro-piccct",
+      "description": "Medcomp became aware of a condition in which the hydrophilic coating on the guidewire may swell inconsistently when hydrated with saline, resulting in clumping.",
       "pub_date": "2026-12-21T23:00:00+00:00"
     },
     {
