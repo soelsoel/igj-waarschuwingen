@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-24T10:19:44+00:00",
-  "count": 314,
+  "generated_at": "2026-12-29T17:59:10+00:00",
+  "count": 315,
   "warnings": [
+    {
+      "id": "d11df13c36bb",
+      "guid": "doc-6b33a51be402bf6eedee6f71",
+      "title_raw": "Raysearch laboratories ab raystation",
+      "company": "Raysearch laboratories ab raystation",
+      "reference_code": "",
+      "apparatus_name": "Raysearch laboratories ab raystation",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/29/raysearch-laboratories-ab-raystation",
+      "description": "This notice concerns an issue found with the photon Monte Carlo dose calculation in RayStation/RayPlan\n12A through v2026 including some service packs. When a treatment plan includes a bolus that is not\nassigned to all treatment beams, or uses...",
+      "pub_date": "2026-12-28T23:00:00+00:00"
+    },
     {
       "id": "3fe29496ccb3",
       "guid": "doc-6b2ce128e402bfb283eb6577",
