@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-29T17:59:10+00:00",
-  "count": 315,
+  "generated_at": "2026-12-31T10:52:10+00:00",
+  "count": 317,
   "warnings": [
+    {
+      "id": "f3f2876787c6",
+      "guid": "doc-6b360a66fb4623dbb568bd2e",
+      "title_raw": "Philips Eagle Eye Platinum",
+      "company": "Philips Eagle Eye Platinum",
+      "reference_code": "",
+      "apparatus_name": "Philips Eagle Eye Platinum",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/31/philips-eagle-eye-platinum",
+      "description": "Pinholes have been identified on the back side of the sterile pouch of some Eagle Eye Platinum Short Tip and Visions PV catheters. A pinhole in the pouch can compromise the sterile barrier and the catheter may no longer be sterile. The pinholes...",
+      "pub_date": "2026-12-30T23:00:00+00:00"
+    },
+    {
+      "id": "36a106d88c62",
+      "guid": "doc-6b362e3de402bfc107eee400",
+      "title_raw": "Micromed s.p.A systemplus evolution software enabling",
+      "company": "Micromed s.p.A systemplus evolution software enabling",
+      "reference_code": "",
+      "apparatus_name": "Micromed s.p.A systemplus evolution software enabling",
+      "link": "https://www.igj.nl/documenten/fsn-2026/12/31/micromed-s.p.a-systemplus-evolution-software-enabling",
+      "description": "Natus has become aware of a complaint where when downloading data in Holter mode in SystemPlus EVOLUTION software, it appears that EEG data belonging to another patient remained in the recording.",
+      "pub_date": "2026-12-30T23:00:00+00:00"
+    },
     {
       "id": "d11df13c36bb",
       "guid": "doc-6b33a51be402bf6eedee6f71",
